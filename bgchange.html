@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Random Background Color</title>
+</head>
+<body id="myBody" style="text-align: center; padding-top: 50px;">
+
+  <button onclick="randomNoGen()">Click Me</button>
+
+  <script>
+    var colors = ["red", "blue", "green", "yellow", "purple", "orange", "pink", "black"];
+
+    function randomNoGen() {
+      var background = document.getElementById("myBody").style;
+      var i = Math.floor(Math.random() * colors.length);
+
+      background.backgroundColor = colors[i];
+    }
+  </script>
+
+</body>
+</html>
